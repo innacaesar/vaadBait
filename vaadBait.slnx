@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="clothingStore/clothingStore.csproj" />
+  <Project Path="vaadBait/vaadBait.csproj" />
+</Solution>
